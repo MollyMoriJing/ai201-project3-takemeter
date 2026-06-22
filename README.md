@@ -168,6 +168,12 @@ grounding-gradient shape but rebuilt it for pet advice and added an out-of-sampl
 for banter. I also pivoted data sources twice (Reddit → forums → Pets SE), so the
 taxonomy was designed against the source I could actually collect.
 
+
+
+https://github.com/user-attachments/assets/6d2277ec-93f4-4ccb-b804-d9f17dc55540
+
+
+
 ## AI usage
 
 1. **Annotation:** Claude pre-labeled all 204 rows against the rubric; I reviewed and
