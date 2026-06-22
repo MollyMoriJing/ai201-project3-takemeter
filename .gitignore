@@ -1,0 +1,14 @@
+.env
+
+# Annotation scratch
+data/labeling_sheet.tsv
+data/tagged_pool.json
+
+# Pipeline scripts
+scripts/
+
+# Python / OS junk
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.DS_Store
